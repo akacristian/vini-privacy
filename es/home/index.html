@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vini: Aprende de vino, sin miedo</title>
+  <meta name="description" content="Vini es una app gratuita para iPhone que enseña a cualquier principiante a catar, hablar de vino y elegirlo en unos minutos al día. Sin jerga y sin anuncios.">
+  <link rel="canonical" href="https://akacristian.github.io/vini-privacy/es/home/">
+  <link rel="alternate" hreflang="en" href="https://akacristian.github.io/vini-privacy/home/">
+  <link rel="alternate" hreflang="es" href="https://akacristian.github.io/vini-privacy/es/home/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Vini: Aprende de vino, sin miedo">
+  <meta property="og:description" content="Lecciones de vino cortas y prácticas para principiantes. Gratis, en español e inglés.">
+  <meta property="og:url" content="https://akacristian.github.io/vini-privacy/es/home/">
+  <meta property="og:image" content="https://akacristian.github.io/vini-privacy/assets/apple-touch-icon.png">
+  <meta name="theme-color" content="#FBF7EA" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#170D10" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="../../assets/icon-96.png">
+  <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="../../style.css">
+  <script>document.documentElement.classList.add('js')</script>
+  <script src="../../site.js" defer></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5.5" y="10.5" width="13" height="10" rx="2.5" fill="currentColor"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5" fill="none" stroke="currentColor" stroke-width="2.2"/></symbol>
+  <symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 2.5c.6 3.2 4.5 5.4 4.5 10.2A4.5 4.5 0 0 1 12 21.5a4.6 4.6 0 0 1-4.7-4.6c0-2.3 1.3-3.6 2.2-4.7.3 1.5.9 2.4 1.9 2.8-.4-3.6.4-7 .6-12.5z" fill="currentColor"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z" fill="currentColor"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19C5 10 11 5 20 4c0 9-5 15-14 15m0 0 7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3.5 12h17M12 3.5c2.6 2.6 3.6 5.4 3.6 8.5s-1 5.9-3.6 8.5c-2.6-2.6-3.6-5.4-3.6-8.5s1-5.9 3.6-8.5z" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><rect x="6.5" y="2.5" width="11" height="19" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10.5 18.5h3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-gift" viewBox="0 0 24 24"><path d="M4 11h16v9H4zM3 7.5h18V11H3zM12 7.5V20M12 7.5C9 7.5 7.5 6.5 7.5 5S9 3 12 7.5zm0 0c3 0 4.5-1 4.5-2.5S15 3 12 7.5z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v5.5c0 4.5-3 8-7 9.5-4-1.5-7-5-7-9.5V6z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8.8 12l2.3 2.3 4.2-4.3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-glass" viewBox="0 0 24 24"><path d="M7 3h10c0 4.5-.6 8.5-5 8.5S7 7.5 7 3zM12 11.5V20M8.5 20.5h7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="branch" viewBox="0 0 300 110">
+    <path class="wood" d="M240 14 C 200 16, 160 30, 110 32 S 40 28, 16 18"/>
+    <path class="stem" d="M64 30 C 60 44, 62 58, 60 80"/>
+    <path class="tendril" d="M16 18 c -10 -4 -14 6 -8 10 c 6 4 10 -4 4 -6"/>
+    <path class="tendril" d="M178 24 c 4 -12 16 -12 16 -2 c 0 8 -10 6 -8 0"/>
+    <g transform="translate(140 27) rotate(-38)"><path class="leaf" d="M0 0 C 6 -15 24 -21 36 -16 C 32 -2 18 6 0 0 Z"/><path class="vein" d="M3 -1 L 30 -13"/></g>
+    <g transform="translate(92 34) rotate(150)"><path class="leaf" d="M0 0 C 6 -13 21 -18 31 -14 C 28 -2 15 5 0 0 Z"/><path class="vein" d="M3 -1 L 26 -11"/></g>
+  </symbol>
+</svg>
+
+<a class="skip" href="#main">Ir al contenido</a>
+
+<header class="site-header">
+  <div class="bar">
+    <a class="brand" href="./"><img src="../../assets/icon-96.png" alt="" width="34" height="34">Vini</a>
+    <nav class="nav-links" aria-label="Principal">
+      <a class="hide-sm" href="#how">Cómo funciona</a>
+      <a class="hide-sm" href="#course">El curso</a>
+      <a href="../support/">Ayuda</a>
+      <a class="lang" href="../../home/" lang="en" hreflang="en">English</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Un curso de vino gratis para principiantes</span>
+        <h1>El vino, <em>sin</em> miedo.</h1>
+        <p class="lede">Aprende a catar, hablar de vino y elegirlo en unos minutos al día. Lecciones cortas y prácticas, cero jerga y Vini a tu lado todo el camino.</p>
+        <div class="cta-row">
+          <span class="store" role="note" aria-label="Muy pronto en el App Store">
+            <svg aria-hidden="true"><use href="#i-phone"/></svg>
+            <span><small>Muy pronto en el</small><strong>App Store</strong></span>
+          </span>
+          <a class="btn btn-ghost" href="#course">Ver el curso</a>
+        </div>
+        <ul class="facts">
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Gratis y sin anuncios</li>
+          <li><svg aria-hidden="true"><use href="#i-clock"/></svg>Lecciones de 3 a 5 minutos</li>
+          <li><svg aria-hidden="true"><use href="#i-globe"/></svg>En español e inglés</li>
+        </ul>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="phone"><img src="../../assets/shots/es/1-grapevine-path.webp" alt="" width="640" height="1391"></div>
+        <img class="hero-mascot" src="../../assets/vini/happy.webp" alt="" width="396" height="480">
+        <span class="chip chip-streak"><svg><use href="#i-flame"/></svg>Racha de 12 días</span>
+        <span class="chip chip-xp"><svg><use href="#i-star"/></svg>+20 XP</span>
+      </div>
+    </div>
+    <svg class="hills" viewBox="0 0 1440 220" aria-hidden="true">
+      <path class="far" d="M0 120 C 240 60, 420 70, 640 110 S 1100 40, 1440 90 V220 H0Z"/>
+      <path class="near" d="M0 170 C 300 120, 560 130, 820 165 S 1240 120, 1440 150 V220 H0Z"/>
+      <path class="row" d="M0 188 C 300 138, 560 148, 820 183 S 1240 138, 1440 168"/>
+      <path class="row" d="M0 206 C 300 156, 560 166, 820 201 S 1240 156, 1440 186"/>
+    </svg>
+  </section>
+
+  <section class="features" id="how">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <span class="eyebrow">Cómo funciona</span>
+        <h2>Aprende haciendo, no memorizando</h2>
+        <p>Cada palabra del vino se explica antes de usarla. Sin exámenes ni esnobismo, solo un poco de vino cada día.</p>
+      </div>
+
+      <div class="feature">
+        <div class="feature-media" data-reveal>
+          <div class="phone"><img src="../../assets/shots/es/2-interactive-lab.webp" alt="Una lección de Vini donde deslizas por las seis etapas para hacer vino tinto" width="640" height="1391" loading="lazy"></div>
+          <img class="pose" src="../../assets/vini/lesson-swirl.webp" alt="" loading="lazy">
+        </div>
+        <div data-reveal>
+          <span class="eyebrow">Laboratorios prácticos</span>
+          <h3>Siente la diferencia, no solo la leas</h3>
+          <p>Las lecciones combinan explicaciones rápidas con pequeños experimentos. Mueve la fecha de cosecha y nota el cambio, deja reposar un "té" para sentir el tanino o sirve un tinto intenso junto a un plato delicado y mira quién gana.</p>
+          <p class="tip"><svg aria-hidden="true"><use href="#i-glass"/></svg>Cada lección termina con un consejo que puedes usar esa misma noche en un restaurante o una tienda de vinos.</p>
+        </div>
+      </div>
+
+      <div class="feature">
+        <div class="feature-media" data-reveal>
+          <div class="phone"><img src="../../assets/shots/es/5-tasting-note.webp" alt="Una nota de cata que Vini escribió con tus respuestas" width="640" height="1391" loading="lazy"></div>
+          <img class="pose" src="../../assets/vini/lesson-nose.webp" alt="" loading="lazy">
+        </div>
+        <div data-reveal>
+          <span class="eyebrow">Guía de cata</span>
+          <h3>Cata la copa que tienes enfrente</h3>
+          <p>La pestaña Catar te guía con cualquier copa, paso a paso: mirar, oler, probar. Tus impresiones se convierten en una nota de cata real.</p>
+          <p>¿Sabes qué uva es? Vini compara tus notas con las de manual, así sabes qué buscar la próxima vez.</p>
+        </div>
+      </div>
+
+      <div class="feature">
+        <div class="feature-media" data-reveal>
+          <div class="phone"><img src="../../assets/shots/es/4-words.webp" alt="La colección Palabras con los términos de vino que has encontrado" width="640" height="1391" loading="lazy"></div>
+          <img class="pose" src="../../assets/vini/lesson-restaurant.webp" alt="" loading="lazy">
+        </div>
+        <div data-reveal>
+          <span class="eyebrow">Palabras</span>
+          <h3>Palabras que sí vas a usar</h3>
+          <p>Cada palabra del vino que aprendes se guarda en tu colección Palabras, con un significado claro, una forma de recordarla y una frase para decir en la mesa.</p>
+          <p>Practícalas con tarjetas o juega Ronda rápida, un juego de repaso veloz.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="course" id="course">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <span class="eyebrow">El curso</span>
+        <h2>Tu camino crece como una vid</h2>
+        <p>Cuatro hileras, treinta lecciones, una uva a la vez. Cada lección que terminas madura una uva, así siempre sabes qué sigue.</p>
+      </div>
+
+      <ol class="journey">
+        <li class="trunk" aria-hidden="true">
+          <svg viewBox="0 0 64 1000" preserveAspectRatio="none">
+            <path class="bark" vector-effect="non-scaling-stroke" d="M32 0 C 18 120, 46 220, 32 340 S 20 560, 32 680 S 44 880, 32 1000"/>
+            <path class="grain" vector-effect="non-scaling-stroke" d="M36 0 C 22 120, 50 220, 36 340 S 24 560, 36 680 S 48 880, 36 1000"/>
+          </svg>
+        </li>
+
+        <li class="stop">
+          <div class="sign"><small>Hilera 1</small><strong>Fundamentos</strong></div>
+          <div class="stop-body">
+            <div class="bunch" aria-hidden="true">
+              <svg class="branch"><use href="#branch"/></svg>
+              <div class="cluster">
+                <span class="grape"><svg class="tick"><use href="#i-check"/></svg><svg class="lock"><use href="#i-lock"/></svg></span>
+                <span class="grape"><svg class="tick"><use href="#i-check"/></svg><svg class="lock"><use href="#i-lock"/></svg></span>
+                <span class="grape"><svg class="tick"><use href="#i-check"/></svg><svg class="lock"><use href="#i-lock"/></svg></span>
+                <span class="grape"><svg class="tick"><use href="#i-check"/></svg><svg class="lock"><use href="#i-lock"/></svg></span>
+                <span class="grape"><svg class="tick"><use href="#i-check"/></svg><svg class="lock"><use href="#i-lock"/></svg></span>
+                <span class="grape"><svg class="tick"><use href="#i-check"/></svg><svg class="lock"><use href="#i-lock"/></svg></span>
+              </div>
+            </div>
+            <div class="stop-text" data-reveal>
+              <h3>Empieza por la copa</h3>
+              <p>Qué es el vino, cómo catarlo, cómo se hace y cómo guardar una botella en su mejor momento.</p>
+              <span class="count"><svg aria-hidden="true"><use href="#i-leaf"/></svg>6 lecciones</span>
+              <img class="stop-pose" src="../../assets/vini/sniff.webp" alt="" loading="lazy">
+            </div>
+          </div>
+        </li>
+
+        <li class="stop right">
+          <div class="sign"><small>Hilera 2</small><strong>Uvas</strong></div>
+          <div class="stop-body">
+            <div class="bunch" aria-hidden="true">
+              <svg class="branch"><use href="#branch"/></svg>
+              <div class="cluster">
+                <span class="grape"><svg class="tick"><use href="#i-check"/></svg><svg class="lock"><use href="#i-lock"/></svg></span>
+                <span class="grape"><svg class="tick"><use href="#i-check"/></svg><svg class="lock"><use href="#i-lock"/></svg></span>
+                <span class="grape"><svg class="tick"><use href="#i-check"/></svg><svg class="lock"><use href="#i-lock"/></svg></span>
+                <span class="grape"><svg class="tick"><use href="#i-check"/></svg><svg class="lock"><use href="#i-lock"/></svg></span>
+                <span class="grape"><svg class="tick"><use href="#i-check"/></svg><svg class="lock"><use href="#i-lock"/></svg></span>
+                <span class="grape"><svg class="tick"><use href="#i-check"/></svg><svg class="lock"><use href="#i-lock"/></svg></span>
+              </div>
+            </div>
+            <div class="stop-text" data-reveal>
+              <h3>Conoce las uvas</h3>
+              <p>Diez uvas que vale la pena conocer, del Pinot Noir y el Cabernet al Riesling y el Moscato, en una rama de tintas y otra de blancas.</p>
+              <span class="count"><svg aria-hidden="true"><use href="#i-leaf"/></svg>10 lecciones</span>
+              <img class="stop-pose" src="../../assets/vini/grapestomp.webp" alt="" loading="lazy">
+            </div>
+          </div>
+        </li>
+
+        <li class="stop">
+          <div class="sign"><small>Hilera 3</small><strong>Regiones</strong></div>
+          <div class="stop-body">
+            <div class="bunch" aria-hidden="true">
+              <svg class="branch"><use href="#branch"/></svg>
+              <div class="cluster">
+                <span class="grape"><svg class="tick"><use href="#i-check"/></svg><svg class="lock"><use href="#i-lock"/></svg></span>
+                <span class="grape"><svg class="tick"><use href="#i-check"/></svg><svg class="lock"><use href="#i-lock"/></svg></span>
+                <span class="grape"><svg class="tick"><use href="#i-check"/></svg><svg class="lock"><use href="#i-lock"/></svg></span>
+                <span class="grape"><svg class="tick"><use href="#i-check"/></svg><svg class="lock"><use href="#i-lock"/></svg></span>
+                <span class="grape"><svg class="tick"><use href="#i-check"/></svg><svg class="lock"><use href="#i-lock"/></svg></span>
+                <span class="grape"><svg class="tick"><use href="#i-check"/></svg><svg class="lock"><use href="#i-lock"/></svg></span>
+              </div>
+            </div>
+            <div class="stop-text" data-reveal>
+              <h3>Encuéntralo en el mapa</h3>
+              <p>Francia, Italia, España y el Nuevo Mundo, con mapas ilustrados que puedes tocar para explorar.</p>
+              <span class="count"><svg aria-hidden="true"><use href="#i-leaf"/></svg>9 lecciones</span>
+              <img class="stop-pose" src="../../assets/vini/compass.webp" alt="" loading="lazy">
+            </div>
+          </div>
+        </li>
+
+        <li class="stop right">
+          <div class="sign"><small>Hilera 4</small><strong>Comida y servicio</strong></div>
+          <div class="stop-body">
+            <div class="bunch" aria-hidden="true">
+              <svg class="branch"><use href="#branch"/></svg>
+              <div class="cluster">
+                <span class="grape"><svg class="tick"><use href="#i-check"/></svg><svg class="lock"><use href="#i-lock"/></svg></span>
+                <span class="grape"><svg class="tick"><use href="#i-check"/></svg><svg class="lock"><use href="#i-lock"/></svg></span>
+                <span class="grape"><svg class="tick"><use href="#i-check"/></svg><svg class="lock"><use href="#i-lock"/></svg></span>
+                <span class="grape"><svg class="tick"><use href="#i-check"/></svg><svg class="lock"><use href="#i-lock"/></svg></span>
+                <span class="grape"><svg class="tick"><use href="#i-check"/></svg><svg class="lock"><use href="#i-lock"/></svg></span>
+                <span class="grape"><svg class="tick"><use href="#i-check"/></svg><svg class="lock"><use href="#i-lock"/></svg></span>
+              </div>
+            </div>
+            <div class="stop-text" data-reveal>
+              <h3>Llévalo a la mesa</h3>
+              <p>Maridar vino con comida, leer una etiqueta, detectar una botella en mal estado y pedir en un restaurante.</p>
+              <span class="count"><svg aria-hidden="true"><use href="#i-leaf"/></svg>5 lecciones</span>
+              <img class="stop-pose" src="../../assets/vini/waiter.webp" alt="" loading="lazy">
+            </div>
+          </div>
+        </li>
+
+        <li class="roots" aria-hidden="true">
+          <svg viewBox="0 0 240 90">
+            <ellipse class="soil" cx="120" cy="72" rx="118" ry="16"/>
+            <path stroke-width="8" d="M120 0 C 120 30, 110 50, 80 66"/>
+            <path stroke-width="8" d="M120 0 C 122 30, 136 50, 168 64"/>
+            <path stroke-width="4" d="M120 12 C 116 42, 98 66, 56 76"/>
+            <path stroke-width="4" d="M120 12 C 124 44, 150 66, 192 76"/>
+          </svg>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="promise">
+    <div class="wrap promise-grid">
+      <img class="pose" src="../../assets/vini/trophy.webp" alt="" loading="lazy" data-reveal>
+      <div data-reveal>
+        <span class="eyebrow">Gratis para todos</span>
+        <h2>Sin anuncios. Sin suscripciones. Sin trampas.</h2>
+        <ul>
+          <li><svg aria-hidden="true"><use href="#i-gift"/></svg><strong>Todas las lecciones son gratis</strong>Las treinta lecciones, la guía de cata y la práctica de palabras.</li>
+          <li><svg aria-hidden="true"><use href="#i-shield"/></svg><strong>Nada que venderte</strong>Sin anuncios, sin compras y sin rastreo en otras apps.</li>
+          <li><svg aria-hidden="true"><use href="#i-phone"/></svg><strong>Tu progreso, en tu teléfono</strong>Se guarda en tu iPhone. Inicia sesión con Apple o Google solo si quieres un respaldo.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="get" id="get">
+    <div class="wrap" data-reveal>
+      <img class="pose" src="../../assets/vini/happy.webp" alt="" loading="lazy">
+      <h2>Sírvete una copa y empieza</h2>
+      <p>Vini llega muy pronto al App Store para iPhone, en español e inglés.</p>
+      <div class="cta-row">
+        <span class="store" role="note" aria-label="Muy pronto en el App Store">
+          <svg aria-hidden="true"><use href="#i-phone"/></svg>
+          <span><small>Muy pronto en el</small><strong>App Store</strong></span>
+        </span>
+      </div>
+      <p class="fine">Vini es para personas con la edad legal para beber alcohol donde viven.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="../../assets/icon-96.png" alt="" width="28" height="28">Vini</a>
+    <span class="tag">El vino, sin miedo.</span>
+    <nav aria-label="Pie de página">
+      <a href="../">Privacidad</a>
+      <a href="../support/">Ayuda</a>
+      <a href="../../home/" lang="en" hreflang="en">English</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

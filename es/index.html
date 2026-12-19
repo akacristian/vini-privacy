@@ -6,17 +6,43 @@
   <title>Política de privacidad de Vini</title>
   <meta name="description" content="Cómo la app Vini para aprender sobre vino maneja tu información.">
   <link rel="alternate" hreflang="en" href="../">
+  <meta name="theme-color" content="#FBF7EA" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#170D10" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="../assets/icon-96.png">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
   <link rel="stylesheet" href="../style.css">
+  <script>document.documentElement.classList.add('js')</script>
+  <script src="../site.js" defer></script>
 </head>
 <body>
-<main>
-  <nav>
-    <span class="brand">Vini</span>
-    <a href="../" lang="en">English</a>
-  </nav>
+<a class="skip" href="#main">Ir al contenido</a>
 
+<header class="site-header">
+  <div class="bar">
+    <a class="brand" href="home/"><img src="../assets/icon-96.png" alt="" width="34" height="34">Vini</a>
+    <nav class="nav-links" aria-label="Principal">
+      <a class="hide-sm" href="home/#how">Cómo funciona</a>
+      <a class="hide-sm" href="home/#course">El curso</a>
+      <a href="../es/support/">Ayuda</a>
+      <a class="lang" href="../" lang="en" hreflang="en">English</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="doc">
+
+  <div class="doc-head">
   <h1>Política de privacidad</h1>
   <p class="date">Fecha de entrada en vigor: 6 de diciembre de 2026</p>
+    <svg class="vine-rule" viewBox="0 0 190 30" aria-hidden="true">
+      <path stroke-width="4" d="M2 10 C 50 4, 110 18, 188 8"/>
+      <path class="leaf" d="M40 8 C 44 -2 58 -4 64 0 C 60 10 50 12 40 8 Z"/>
+      <path class="leaf" d="M128 13 C 134 22 148 24 154 20 C 150 10 138 8 128 13 Z"/>
+      <circle class="g" cx="86" cy="20" r="6"/><circle class="g" cx="98" cy="21" r="6"/><circle class="g turning" cx="92" cy="27" r="3"/>
+      <circle class="g unripe" cx="170" cy="17" r="5"/>
+    </svg>
+    <img class="doc-pose" src="../assets/vini/compass.webp" alt="">
+  </div>
 
   <p>Vini (“la app”) es una app educativa sobre vino para iOS, operada por Cristian Cruz (“nosotros”). Esta política explica qué información maneja la app, por qué y qué control tienes sobre ella.</p>
 
@@ -77,7 +103,26 @@
 
   <p>En caso de discrepancia entre esta traducción y la versión en inglés, prevalece la versión en inglés.</p>
 
-  <footer>Vini: el vino, sin miedo.</footer>
+  <aside class="doc-cta">
+    <img src="../assets/vini/happy.webp" alt="">
+    <div>
+      <strong>¿Recién empiezas con el vino?</strong>
+      <p>Vini te lo enseña en unos minutos al día, gratis y sin jerga.</p>
+      <a class="btn btn-primary" href="home/">Conoce a Vini</a>
+    </div>
+  </aside>
 </main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <a class="brand" href="home/"><img src="../assets/icon-96.png" alt="" width="28" height="28">Vini</a>
+    <span class="tag">El vino, sin miedo.</span>
+    <nav aria-label="Pie de página">
+      <a href="../es/" aria-current="page">Privacidad</a>
+      <a href="../es/support/">Ayuda</a>
+      <a href="../" lang="en" hreflang="en">English</a>
+    </nav>
+  </div>
+</footer>
 </body>
 </html>
